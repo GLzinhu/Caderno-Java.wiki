@@ -19,7 +19,7 @@
  `}`
  `}`
 
-#3 Olá mundo kotlin
+# 3 Olá mundo kotlin
 
 `fun main() {`
   `println("Olá mundo")`
@@ -41,3 +41,26 @@
   `println(myBoolean)`
   `println(myText)`
 `}`
+
+# 4 Condições
+_`fun main(args: Array<String>) {`_
+  _`println("Qual seu nome:")`_
+  _`val nome = readLine()!!`_
+  _`println("Olá "+nome )`_
+  _`println("Qual sua idade:")`_
+  _`//`_
+  _`print("Qual sua idade:")`_
+  _`var idade = readLine()!!`_
+  _`println("Sua idade é: "+idade)`_
+
+  _`val num = idade.toInt(`_
+    
+  _`)`_
+
+  _`if (num >=18) {`_
+    _`println("Você é maior de idade")`_
+  _`}else{`_
+    _`println("Você é menor de idade")`_
+  _`}`_
+  
+_`}`_
