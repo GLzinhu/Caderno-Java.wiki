@@ -42,25 +42,25 @@
   `println(myText)`
 `}`
 
-# 4 Condições
-`_`_`fun main(args: Array<String>) {`_`_`
-  `_`_`println("Qual seu nome:")`_`_`
-  `_`_`val nome = readLine()!!`_`_`
-  `_`_`println("Olá "+nome )`_`_`
-  `_`_`println("Qual sua idade:")`_`_`
-  `_`_`//`_`_`
-  `_`_`print("Qual sua idade:")`_`_`
-  `_`_`var idade = readLine()!!`_`_`
-  `_`_`println("Sua idade é: "+idade)`_`_`
+# 5 Condições
+`fun main(args: Array<String>) {`
+  `println("Qual seu nome:")`
+  `val nome = readLine()!!`
+  `println("Olá "+nome )`
+  `println("Qual sua idade:")`
+  `//`
+  `print("Qual sua idade:")`
+  `var idade = readLine()!!`
+  `println("Sua idade é: "+idade)`
 
-  `_`_`val num = idade.toInt(`_`_`
+  `val num = idade.toInt(`
     
-  `_`_`)`_`_`
+  `)`
 
-  `_`_`if (num >=18) {`_`_`
-    `_`_`println("Você é maior de idade")`_`_`
-  `_`_`}else{`_`_`
-    `_`_`println("Você é menor de idade")`_`_`
-  `_`_`}`_`_`
+  `if (num >=18) {`
+    `println("Você é maior de idade")`
+  `}else{`
+    `println("Você é menor de idade")`
+  `}`
   
-`_`_`}`_`_`
+`}`
