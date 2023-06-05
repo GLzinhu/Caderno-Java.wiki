@@ -23,7 +23,7 @@
 
 # 3 Olá mundo kotlin
 
-`fun main() {`
+     `fun main() {`
   `println("Olá mundo")`
   `var nome: String = "GLzinho"`
   `val nascimento: Int = 2005`
