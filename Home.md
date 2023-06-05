@@ -42,7 +42,7 @@
   `println(myLetter)`
   `println(myBoolean)`
   `println(myText)`
-`}`
+     `}`
 
 # 4 Operadores Matemáticos
 `fun main() { `
