@@ -88,3 +88,9 @@
      `}`
   
      `}`
+
+#6 Classes Kotlin
+https://github.com/GLzinhu/Caderno-Java/blob/main/classekotlin.txt
+
+# 7 Classes java
+https://github.com/GLzinhu/Caderno-Java/blob/main/classesjava.txt
