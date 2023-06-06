@@ -95,7 +95,7 @@ https://github.com/GLzinhu/Caderno-Java/blob/main/classekotlin.txt
 # 7 Classes java
 https://github.com/GLzinhu/Caderno-Java/blob/main/classesjava.txt
 
-# 8 Método Java
+# 9 Variaveis
 
      `fun main(args: Array<String>) {`
      `//criar uma variavel tipo  boolean false e true`
@@ -113,3 +113,14 @@ https://github.com/GLzinhu/Caderno-Java/blob/main/classesjava.txt
      `}`
   
      `}`
+
+# 10 Funções
+
+    `//cria uma função(metodo)que escreve ma tela`
+    `fun MinhaFuncao(){`
+    `println("minha função escreve na tela")`
+    `}`
+    `fun main(args: Array<String>) {`
+    `MinhaFuncao()`
+    `MinhaFuncao()`
+    `}`
