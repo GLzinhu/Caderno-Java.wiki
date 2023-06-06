@@ -24,67 +24,67 @@
 # 3 Olá mundo kotlin
 
      `fun main() {`
-  `println("Olá mundo")`
-  `var nome: String = "GLzinho"`
-  `val nascimento: Int = 2005`
+     `println("Olá mundo")`
+     `var nome: String = "GLzinho"`
+     `val nascimento: Int = 2005`
 
-  `println(nome)          // exibe o nome`
-  `println(nascimento)  // exibe o nascimento`
+     `println(nome)          // exibe o nome`
+     `println(nascimento)  // exibe o nascimento`
  
-  `val myNum = 5             // Int`
-`val myDoubleNum = 5.99    // Double`
-`val myLetter = 'D'        // Char`
-`val myBoolean = true      // Boolean`
-`val myText = "Olá"      // String`
+     `val myNum = 5             // Int`
+     `val myDoubleNum = 5.99    // Double`
+     `val myLetter = 'D'        // Char`
+     `val myBoolean = true      // Boolean`
+     `val myText = "Olá"      // String`
 
-  `println(myNum)`
-  `println(myDoubleNum)`
-  `println(myLetter)`
-  `println(myBoolean)`
-  `println(myText)`
+     `println(myNum)`
+     `println(myDoubleNum)`
+     `println(myLetter)`
+     `println(myBoolean)`
+     `println(myText)`
      `}`
 
 # 4 Operadores Matemáticos
-`fun main() { `
-  `var x = 13`
-  `var y = 3`
-  `var soma=x+y`
-  `println("A soma é:"+soma) `
-  `var sub=x-y`
-  `println("A subtração é:"+sub)`
-  `var mult=x*y`
-  `println("A multiplicação é:"+mult)`
-  `var div=x/y`
-  `println("A divisão é:"+div)`
-  `//`
-  `var rest=x%y`
-  `println("O resto da divisão é:"+rest)`
-  `println("O x é:"+x)`
-  `++x`
-  `println("Agora o x é:"+x)`
-  `--x`
-  `println("Agora a soma é o x menos 1:"+x)`
-`} `
+     `fun main() { `
+     `var x = 13`
+     `var y = 3`
+     `var soma=x+y`
+     `println("A soma é:"+soma) `
+     `var sub=x-y`
+     `println("A subtração é:"+sub)`
+     `var mult=x*y`
+     `println("A multiplicação é:"+mult)`
+     `var div=x/y`
+     `println("A divisão é:"+div)`
+     `//`
+     `var rest=x%y`
+     `println("O resto da divisão é:"+rest)`
+     `println("O x é:"+x)`
+     `++x`
+     `println("Agora o x é:"+x)`
+     `--x`
+     `println("Agora a soma é o x menos 1:"+x)`
+     `} `
 
 # 5 Condições
-`fun main(args: Array<String>) {`
-  `println("Qual seu nome:")`
-  `val nome = readLine()!!`
-  `println("Olá "+nome )`
-  `println("Qual sua idade:")`
-  `//`
-  `print("Qual sua idade:")`
-  `var idade = readLine()!!`
-  `println("Sua idade é: "+idade)`
+     `fun main(args: Array<String>) {`
+     `println("Qual seu nome:")`
+     `val nome = readLine()!!`
+     `println("Olá "+nome )`
+     `println("Qual sua idade:")`
+      `//`
+     `print("Qual sua idade:")`
+     `var idade = readLine()!!`
+     `println("Sua idade é: "+idade)`
 
-  `val num = idade.toInt(`
+     `val num = idade.toInt(`
     
-  `)`
+     `)`
 
-  `if (num >=18) {`
-    `println("Você é maior de idade")`
-  `}else{`
-    `println("Você é menor de idade")`
-  `}`
+     `if (num >=18) {`
+     `println("Você é maior de idade")`
+     `}else{`
+     `println("Você é menor de idade")`
+     `}`
   
-`}`
+     `}`
