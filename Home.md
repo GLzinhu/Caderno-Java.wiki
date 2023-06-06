@@ -95,7 +95,10 @@ https://github.com/GLzinhu/Caderno-Java/blob/main/classekotlin.txt
 # 7 Classes java
 https://github.com/GLzinhu/Caderno-Java/blob/main/classesjava.txt
 
-# 9 Variaveis
+# 8 Método Java
+https://github.com/GLzinhu/Caderno-Java/blob/main/metodojava.txt
+
+# 9 Variáveis
 
      `fun main(args: Array<String>) {`
      `//criar uma variavel tipo  boolean false e true`
