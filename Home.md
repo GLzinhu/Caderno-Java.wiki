@@ -127,3 +127,6 @@ https://github.com/GLzinhu/Caderno-Java/blob/main/metodojava.txt
     `MinhaFuncao()`
     `MinhaFuncao()`
     `}`
+
+# 11 Funções 3
+https://github.com/GLzinhu/Caderno-Java/blob/main/fun%C3%A7%C3%A3o3
