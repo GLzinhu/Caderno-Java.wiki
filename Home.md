@@ -130,3 +130,6 @@ https://github.com/GLzinhu/Caderno-Java/blob/main/metodojava.txt
 
 # 11 Funções 3
 https://github.com/GLzinhu/Caderno-Java/blob/main/fun%C3%A7%C3%A3o3
+
+# 12 Classes kotlin
+https://github.com/GLzinhu/Caderno-Java/blob/main/classesk2
